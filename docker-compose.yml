@@ -27,9 +27,15 @@ services:
       sqlserver:
         condition: service_healthy
     entrypoint: ["/bin/bash", "-c"]
-    command: >
-      /opt/mssql-tools18/bin/sqlcmd -b -S sqlserver -U sa -P "$$MSSQL_SA_PASSWORD" -C
-      -Q "IF DB_ID(N'reciclabairro') IS NULL CREATE DATABASE [reciclabairro]"
+    command:
+      - |
+        for tentativa in {1..12}; do
+          if /opt/mssql-tools18/bin/sqlcmd -b -l 10 -S tcp:sqlserver,1433 -U sa -P "$MSSQL_SA_PASSWORD" -C -Q "IF DB_ID(N'reciclabairro') IS NULL CREATE DATABASE [reciclabairro]"; then
+            exit 0
+          fi
+          sleep 5
+        done
+        exit 1
   api:
     build: .
     environment:
