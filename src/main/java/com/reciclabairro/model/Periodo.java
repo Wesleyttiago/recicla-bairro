@@ -1,2 +1,5 @@
 package com.reciclabairro.model;
-public enum Periodo { MANHA,TARDE }
+
+public enum Periodo {
+    MANHA, TARDE
+}
