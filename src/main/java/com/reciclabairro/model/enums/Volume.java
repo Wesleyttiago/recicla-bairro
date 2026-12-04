@@ -1,4 +1,4 @@
-package com.reciclabairro.model;
+package com.reciclabairro.model.enums;
 
 public enum Volume {
     PEQUENO(15), MEDIO(40), GRANDE(100);

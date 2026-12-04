@@ -1,4 +1,9 @@
-package com.reciclabairro.model;
+package com.reciclabairro.model.bonificacao;
+
+import com.reciclabairro.model.coleta.Coleta;
+import com.reciclabairro.model.base.EntidadeBase;
+import com.reciclabairro.model.enums.TipoTransacao;
+import com.reciclabairro.model.usuario.Usuario;
 
 import jakarta.persistence.*;
 import java.time.*;

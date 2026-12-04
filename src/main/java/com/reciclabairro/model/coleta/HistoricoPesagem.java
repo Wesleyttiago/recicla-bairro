@@ -1,4 +1,6 @@
-package com.reciclabairro.model;
+package com.reciclabairro.model.coleta;
+
+import com.reciclabairro.model.base.EntidadeBase;
 
 import jakarta.persistence.*;
 import java.time.*;

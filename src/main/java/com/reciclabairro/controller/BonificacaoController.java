@@ -1,6 +1,11 @@
 package com.reciclabairro.controller;
 
-import com.reciclabairro.model.*;
+import com.reciclabairro.model.bonificacao.ExtratoPontos;
+import com.reciclabairro.model.bonificacao.Parceiro;
+import com.reciclabairro.model.bonificacao.Recompensa;
+import com.reciclabairro.model.bonificacao.Resgate;
+import com.reciclabairro.model.enums.TipoEstabelecimento;
+import com.reciclabairro.model.usuario.Usuario;
 import com.reciclabairro.service.*;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.*;

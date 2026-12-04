@@ -1,6 +1,7 @@
 package com.reciclabairro.repository;
 
-import com.reciclabairro.model.*;
+import com.reciclabairro.model.coleta.Coleta;
+import com.reciclabairro.model.enums.StatusColeta;
 import java.util.*;
 import jakarta.persistence.LockModeType;
 import org.springframework.data.jpa.repository.*;

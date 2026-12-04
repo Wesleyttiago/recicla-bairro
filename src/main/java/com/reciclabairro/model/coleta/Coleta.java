@@ -1,4 +1,12 @@
-package com.reciclabairro.model;
+package com.reciclabairro.model.coleta;
+
+import com.reciclabairro.model.base.EntidadeBase;
+import com.reciclabairro.model.enums.Material;
+import com.reciclabairro.model.enums.Perfil;
+import com.reciclabairro.model.enums.Periodo;
+import com.reciclabairro.model.enums.StatusColeta;
+import com.reciclabairro.model.usuario.Usuario;
+import com.reciclabairro.model.enums.Volume;
 
 import jakarta.persistence.*;
 import java.time.*;

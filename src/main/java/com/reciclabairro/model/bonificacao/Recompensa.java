@@ -1,4 +1,6 @@
-package com.reciclabairro.model;
+package com.reciclabairro.model.bonificacao;
+
+import com.reciclabairro.model.base.EntidadeBase;
 
 import jakarta.persistence.*;
 

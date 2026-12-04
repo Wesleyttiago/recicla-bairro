@@ -1,6 +1,11 @@
 package com.reciclabairro.controller;
 
-import com.reciclabairro.model.*;
+import com.reciclabairro.model.coleta.Coleta;
+import com.reciclabairro.model.coleta.HistoricoPesagem;
+import com.reciclabairro.model.enums.Material;
+import com.reciclabairro.model.enums.Periodo;
+import com.reciclabairro.model.usuario.Usuario;
+import com.reciclabairro.model.enums.Volume;
 import com.reciclabairro.service.*;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.*;

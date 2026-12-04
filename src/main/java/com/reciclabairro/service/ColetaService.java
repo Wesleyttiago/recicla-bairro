@@ -1,6 +1,15 @@
 package com.reciclabairro.service;
 
-import com.reciclabairro.model.*;
+import com.reciclabairro.model.coleta.Coleta;
+import com.reciclabairro.model.bonificacao.ExtratoPontos;
+import com.reciclabairro.model.coleta.HistoricoPesagem;
+import com.reciclabairro.model.enums.Material;
+import com.reciclabairro.model.enums.Perfil;
+import com.reciclabairro.model.enums.Periodo;
+import com.reciclabairro.model.enums.StatusColeta;
+import com.reciclabairro.model.enums.TipoTransacao;
+import com.reciclabairro.model.usuario.Usuario;
+import com.reciclabairro.model.enums.Volume;
 import com.reciclabairro.repository.*;
 import java.util.*;
 import java.time.*;

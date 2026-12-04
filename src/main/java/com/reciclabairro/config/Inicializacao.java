@@ -1,6 +1,6 @@
 package com.reciclabairro.config;
 
-import com.reciclabairro.model.*;
+import com.reciclabairro.model.enums.Perfil;
 import com.reciclabairro.service.UsuarioService;
 import com.reciclabairro.repository.UsuarioRepository;
 import org.springframework.boot.CommandLineRunner;

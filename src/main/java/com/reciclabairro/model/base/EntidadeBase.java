@@ -1,4 +1,4 @@
-package com.reciclabairro.model;
+package com.reciclabairro.model.base;
 
 import jakarta.persistence.*;
 

@@ -1,6 +1,7 @@
 package com.reciclabairro.controller;
 
-import com.reciclabairro.model.*;
+import com.reciclabairro.model.enums.Perfil;
+import com.reciclabairro.model.usuario.Usuario;
 import com.reciclabairro.service.*;
 import jakarta.validation.Valid;
 import jakarta.validation.constraints.*;

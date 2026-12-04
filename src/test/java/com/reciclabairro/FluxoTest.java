@@ -1,6 +1,16 @@
 package com.reciclabairro;
 
-import com.reciclabairro.model.*;
+import com.reciclabairro.model.coleta.Coleta;
+import com.reciclabairro.model.coleta.HistoricoPesagem;
+import com.reciclabairro.model.enums.Material;
+import com.reciclabairro.model.bonificacao.Parceiro;
+import com.reciclabairro.model.enums.Perfil;
+import com.reciclabairro.model.enums.Periodo;
+import com.reciclabairro.model.bonificacao.Recompensa;
+import com.reciclabairro.model.enums.StatusColeta;
+import com.reciclabairro.model.enums.TipoEstabelecimento;
+import com.reciclabairro.model.usuario.Usuario;
+import com.reciclabairro.model.enums.Volume;
 import org.junit.jupiter.api.Test;
 import static org.junit.jupiter.api.Assertions.*;
 import java.math.BigDecimal;

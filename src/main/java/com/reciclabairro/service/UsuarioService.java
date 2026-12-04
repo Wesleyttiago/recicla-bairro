@@ -1,6 +1,7 @@
 package com.reciclabairro.service;
 
-import com.reciclabairro.model.*;
+import com.reciclabairro.model.enums.Perfil;
+import com.reciclabairro.model.usuario.Usuario;
 import com.reciclabairro.repository.*;
 import com.reciclabairro.interfaces.*;
 import java.util.*;

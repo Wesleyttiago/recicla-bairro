@@ -1,4 +1,8 @@
-package com.reciclabairro.model;
+package com.reciclabairro.model.bonificacao;
+
+import com.reciclabairro.model.base.EntidadeBase;
+import com.reciclabairro.model.enums.TipoEstabelecimento;
+import com.reciclabairro.model.usuario.Usuario;
 
 import jakarta.persistence.*;
 

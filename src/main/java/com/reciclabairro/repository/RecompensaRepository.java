@@ -1,6 +1,6 @@
 package com.reciclabairro.repository;
 
-import com.reciclabairro.model.*;
+import com.reciclabairro.model.bonificacao.Recompensa;
 import java.util.*;
 import jakarta.persistence.LockModeType;
 import org.springframework.data.jpa.repository.*;
